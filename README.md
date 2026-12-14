@@ -7,13 +7,13 @@ documenting limitations.
 
 ## Data
 - Source: [Monthly Air Pollution, data.gov.my / OpenDOSM](https://open.dosm.gov.my/data-catalogue/air_pollution)
-  (Department of Statistics Malaysia and Department of Environment), CC BY 4.0.
+  (Department of Statistics Malaysia and Department of Environment).
 - Monthly average concentrations by pollutant, tabulated from hourly station
-  readings. This project uses the PM 2.5 series. Unit: [state the unit from the dataset page].
-- Raw series: [first date] to [last date] (check with df["date"].min() / max()).
+  readings. This project uses the PM 2.5 series. Unit: micrograms per cubic metre (µg/m³).
+- Raw series: 2017-02-01 to 2024-12-01.
   After building lag features, 72 monthly observations remain (2019-01 to 2024-12).
 - Cleaning: reindexed to a full monthly calendar, interpolated gaps of up to
-  2 months, checked for duplicate dates. [Edit to match your printed output.]
+  2 months, checked for duplicate dates. 
 
 ## Method
 - Features: lags (1-3 months), 3-month rolling mean (shifted to avoid leakage),
